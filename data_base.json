@@ -1,11 +1,13 @@
 {
   "login_custompacht": [
     {
+      "device_id": "1234567890ABCDEF",
+
       "username": "testuser",
+
       "password": "pass123",
+
       "expire_date": "2025-12-31",
-      "offline_allowed": true,
-      "feature_enabled": true
     }
   ]
 }
